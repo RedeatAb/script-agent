@@ -1,0 +1,16 @@
+#!/bin/bash
+# Description: Server Setup 
+
+
+echo "Configuring  your server please wait ..." 
+sleep 3 
+echo 
+yum install git -y 
+useradd ansible 
+mkdir -p /opt/delpoy/logs
+yum install curl wget -y 
+sleep 2
+echo
+echo "Your server was succesfully configured." 
+
+
